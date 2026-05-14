@@ -42,10 +42,10 @@ export function HeroSection({ heroImage, facebookHref, mapHref }: HeroSectionPro
             </a>
           </div>
           <div className="mt-8 flex flex-wrap gap-4 text-sm text-muted">
-            <div className="inline-flex items-center gap-2 rounded-full border border-line bg-white/60 px-4 py-2">
+            <a href="#kontakt" className="inline-flex items-center gap-2 rounded-full border border-line bg-white/60 px-4 py-2 hover:underline">
               <Clock3 className="h-4 w-4 text-accent" />
               Pon-Sob · zapraszamy w godzinach pracy sklepu
-            </div>
+            </a>
           </div>
           <div className="mt-10">
             <SocialLinks facebookHref={facebookHref} mapHref={mapHref} />

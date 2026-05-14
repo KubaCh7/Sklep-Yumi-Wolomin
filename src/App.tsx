@@ -3,6 +3,7 @@ import { Header } from './layout/Header';
 import { HeroSection } from './layout/HeroSection';
 import { SectionGrid } from './layout/SectionGrid';
 import { VisitSection } from './layout/VisitSection';
+import Reviews from './components/Reviews';
 
 import bbqMarinadeImage from '../assets/bbq-marinade.jpg';
 import bbqPasteImage from '../assets/bbq-paste.jpg';
@@ -266,6 +267,7 @@ function App() {
           columnsClassName="grid gap-4 sm:grid-cols-2 xl:grid-cols-4"
         />
 
+        <Reviews />
         <VisitSection mapHref={mapHref} facebookHref={facebookHref} />
       </main>
       <Footer />

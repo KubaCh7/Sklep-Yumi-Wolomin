@@ -26,7 +26,17 @@ export function VisitSection({ mapHref, facebookHref }: VisitSectionProps) {
             </div>
             <div>
               <p className="text-[0.72rem] uppercase tracking-[0.45em] text-accent">Godziny otwarcia</p>
-              <p className="mt-2 text-lg text-ink">Pon-Sob · zapraszamy w godzinach pracy sklepu</p>
+              <div className="mt-2 text-lg text-ink">
+                <ul className="space-y-1">
+                  <li>poniedziałek 09:00–19:00</li>
+                  <li>wtorek 09:00–19:00</li>
+                  <li>środa 09:00–19:00</li>
+                  <li>czwartek 09:00–19:00</li>
+                  <li>piątek 09:00–19:00</li>
+                  <li>sobota 09:00–19:00</li>
+                  <li>niedziela Zamknięte</li>
+                </ul>
+              </div>
             </div>
             <div>
               <p className="text-[0.72rem] uppercase tracking-[0.45em] text-accent">Facebook</p>
